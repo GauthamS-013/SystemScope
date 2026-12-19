@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/SystemScope.dir/link.d CMakeFiles/SystemScope.dir/src/main.cpp.o CMakeFiles/SystemScope.dir/src/RAM.cpp.o CMakeFiles/SystemScope.dir/src/CPU.cpp.o CMakeFiles/SystemScope.dir/src/Process.cpp.o CMakeFiles/SystemScope.dir/src/SystemInfo.cpp.o CMakeFiles/SystemScope.dir/src/Storage.cpp.o -o SystemScope

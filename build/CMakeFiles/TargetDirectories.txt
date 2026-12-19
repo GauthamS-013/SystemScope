@@ -1,0 +1,3 @@
+/home/gautham/projects/SystemScope/build/CMakeFiles/SystemScope.dir
+/home/gautham/projects/SystemScope/build/CMakeFiles/edit_cache.dir
+/home/gautham/projects/SystemScope/build/CMakeFiles/rebuild_cache.dir

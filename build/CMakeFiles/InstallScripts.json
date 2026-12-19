@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gautham/projects/SystemScope/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
