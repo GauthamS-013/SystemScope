@@ -2,9 +2,6 @@
 
 A lightweight Linux system monitor for the terminal, written in C++17. It shows system information, CPU, memory, disk usage and the top processes on a single screen, and refreshes every second.
 
-![SystemScope screenshot](<img width="1542" height="922" alt="Screenshot 2026-12-19 133305" src="https://github.com/user-attachments/assets/c8541cb1-cde7-4436-a8cf-05c1d24d3f93" />
-)
-
 ## Features
 
 - System info: hostname, OS, kernel version, architecture, CPU cores and uptime
